@@ -66422,7 +66422,7 @@ Chapter 77: Straying from the Light, Part Two
 
 > […] agent Argalia, tasked with monitoring activity of known Task Force Monteagle ships operating out of Nova Terra, reported deployment to Sol‐centric‒2461 grid block 4a6‒08e‒f7b, primarily empty space on the astrogation charts.
 > 
-> Stealth recon starship "Spooky Spock" assigned to attempt follow‐up. After forty‐five NTl hours, detection of ship exhaust led to discovery of a Utopia Unbound deep space monitoring station.
+> Stealth recon starship "Spooky Spock" assigned to attempt follow‐up. After forty‐five NTL hours, detection of ship exhaust led to discovery of a Utopia Unbound deep space monitoring station.
 > 
 > Detailed observation and site reconnaissance is impossible due to ongoing Task Force Monteagle presence. Passive sensor sweep suggests that the station is, aside from its discovery by TFM, unremarkable, following the standard design patterns observed in previous deep space monitoring stations.
 > 
@@ -66828,7 +66828,7 @@ Homura continued:
 
 The Homura facsimile would have continued, but Misa waved her aside, preferring to think.
 
-Utopia Unbound was plainly evil. Homura's cause was good, even if her methods were extreme. Though, Misa admitted the Coordinating itself gave her a bit of a pause; they were rather more pious than she was, something like a militant wing of the Cult.
+Utopia Unbound was plainly evil. Homura's cause was good, even if her methods were extreme. Though, Misa admitted the Coordinating Group itself gave her a bit of a pause; they were rather more pious than she was, something like a militant wing of the Cult.
 
 Misa really didn't want to join the Cult. She really didn't want to leave MagOps, or her team, or what was generally a pretty good life. She really didn't want to undergo more terrifying procedures and split her soul and Goddess knows what else.
 
@@ -66944,7 +66944,7 @@ It was satisfying, after so long skulking about, to really let loose, and do so 
 
 Indeed, the whole operation went off shockingly well. Squashed between the Coordinating Group, the Church, and the MSY, Utopia Unbound drastically underperformed projections. Mami‐san had personally protected Carthago; the Church's aboveground headquarters had been destroyed, sure, but that building was largely symbolic; Utopia Unbound's leaks about the magical girl cloning program and the Church's influence were immediately met with successful counterinfluence campaigns; and no alien attack ever came.
 
-*But, as after‐action reports poured in, it became clear that this wasn't purely a matter of inspired defense; rather, Utopia Unbound's activity was hardly even a serious attack.
+But, as after‐action reports poured in, it became clear that this wasn't purely a matter of inspired defense; rather, Utopia Unbound's response was hardly even a serious attack.
 
 There was plenty of speculation about that. Perhaps Utopia Unbound had failed to anticipate the sudden coordinated TCF repair across all of Human space, or maybe there had simply been too little time to tell the aliens to prepare an offensive. Most of the retaliation that did happen appeared to either have been an automatic response to TCF repair, or had resulted from isolated action by local UU agents.
 
